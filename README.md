@@ -93,6 +93,18 @@ gh repo clone \
 
 Salesforce is my main work: Apex, Lightning Web Components, Flow, Experience Cloud and integrations.
 
+My current Salesforce certifications, which you can check on my [Trailblazer profile](https://www.salesforce.com/trailblazer/mahipaljat):
+
+- Salesforce Certified Platform Integration Architect
+- Salesforce Certified Data 360 Consultant
+- Salesforce Certified Agentforce Specialist
+- Salesforce Certified Platform Developer II
+- Salesforce Certified Platform Developer
+- Salesforce Certified JavaScript Developer
+- Salesforce Certified Platform Administrator
+- Salesforce Certified Platform Foundations
+- Salesforce Accredited Agentforce Financial Services Professional
+
 If you're a Salesforce developer using Claude Code or any other agent, I'd like to hear what you're building with it.
 
 <p><img src="assets/divider.png" width="100%" alt=""></p>
@@ -101,6 +113,6 @@ If you're a Salesforce developer using Claude Code or any other agent, I'd like 
 
 ## <img src="assets/chat.png" width="28" height="28" alt=""> Come say hi
 
-I'm on [X](https://x.com/mahipaljyani), [Threads](https://www.threads.com/@mahipal_jyani) and [Instagram](https://www.instagram.com/mahipal.builds/).
+I'm on [LinkedIn](https://www.linkedin.com/in/mahipal-jat/), [X](https://x.com/mahipaljyani), [Threads](https://www.threads.com/@mahipal_jyani) and [Instagram](https://www.instagram.com/mahipal.builds/).
 
 Found a bug in one of the tools? Open an issue on its repo.
